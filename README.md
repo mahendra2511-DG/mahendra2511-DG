@@ -9,7 +9,7 @@
 
 <br/>
 
-<img src="assets/stats.svg" width="100%" alt="11 years in data, 8 AI and ML certifications, 80+ certificates and courses, 4 SnowPro Advanced certifications" />
+<img src="assets/stats.svg" width="100%" alt="11 years in data, 15 AI and ML certificates, 80+ certificates and courses, 16 business domains" />
 
 </div>
 
@@ -17,19 +17,7 @@
 
 I'm an architect with 11 years in data, now focused on AI. I bring **generative AI**, **LLM applications** and **MLOps** to the data platforms businesses already run on, with **governance** built in from the start.
 
-```yaml
-Mahendra_Singh:
-  Role: AI & Data Architect
-  Company: kipi.ai
-  Focus: [Generative AI, RAG, AI Agents, MLOps]
-  Platforms: [Snowflake, Databricks, Microsoft Fabric]
-  Strengths:
-    - Cloud data architecture that serves both BI and AI
-    - Data governance, quality and PII compliance
-    - Enterprise Tableau, supporting 2,000+ users
-  Teaching: Nearly 6 years as a data analytics trainer
-  Writing: BeyondLayer, a weekly newsletter on AI and data
-```
+<img src="assets/pillars.svg" width="100%" alt="Four strengths: AI first (Generative AI and RAG, AI agents and MCP, MLOps in production); Architecture (Cloud data platforms, Data modelling, BI at enterprise scale); Governance (PII compliance, Data quality, Lifecycle management); Sharing (AI blog on Medium, BeyondLayer newsletter, 6 years of training)" />
 
 ---
 
@@ -109,111 +97,110 @@ Mahendra_Singh:
 
 ---
 
-### 🏅 AI Certifications
+### 🏅 Certifications
+
+<sub>Click a card to verify it where a link is available. ✅ solid tick: current &nbsp;•&nbsp; 🕒 clock: earlier credential, now expired</sub>
+
+#### 🤖 AI, ML & Generative AI
 
 <div align="center">
 
-<a href="https://achieve.snowflake.com/96da7e13-0d83-4b4a-8123-d67dffca21c0#acc.UhZ4KC1I"><img src="assets/cert-1.svg" width="24%" alt="SnowPro Advanced: MLOps Engineer, Snowflake, Valid to Oct 2028" /></a>
-<a href="https://achieve.snowflake.com/ecca2a9b-674d-465e-a10a-cbc15118f81d"><img src="assets/cert-2.svg" width="24%" alt="SnowPro Specialty: Gen AI, Snowflake, Valid to Nov 2027" /></a>
-<a href="https://achieve.snowflake.com/a6a4c502-4c17-4898-8fac-f51d5e1a7a95"><img src="assets/cert-3.svg" width="24%" alt="SnowPro Advanced: Data Scientist, Snowflake, Valid to Dec 2027" /></a>
-<a href="https://verify.skilljar.com/c/mnuseddwpugg"><img src="assets/cert-4.svg" width="24%" alt="Claude Certified Architect - Foundations, Anthropic, Valid to Sep 2027" /></a>
-<a href="https://learn.microsoft.com/api/credentials/share/en-us/MahendraSingh-3059/7F5D45571F1BE513?sharingId"><img src="assets/cert-5.svg" width="24%" alt="Microsoft Certified: SQL AI Developer Associate, Microsoft, Valid to Jul 2027" /></a>
-<a href="https://partnercertifications.sigmacomputing.com/credentials/b7bf1670-0f1a-4aef-9922-c823c2e52d9d?preview=1"><img src="assets/cert-6.svg" width="24%" alt="Sigma AI Apps Specialist, Sigma, Valid to Oct 2028" /></a>
-<a href="https://education.securiti.ai/verification/1334B10F6-1334AEC3D-12D26D076/"><img src="assets/cert-7.svg" width="24%" alt="AI Security, Securiti AI, Valid to Apr 2027" /></a>
-<a href="https://developerbadges.snowflake.com/bb9dcd41-50cc-44b9-92d4-d0dc178a632e"><img src="assets/cert-8.svg" width="24%" alt="Build 2025 - 2026: Gen AI Bootcamp, Snowflake, Issued Nov 2025" /></a>
+<a href="https://achieve.snowflake.com/96da7e13-0d83-4b4a-8123-d67dffca21c0#acc.UhZ4KC1I"><img src="assets/cert-1.svg" width="19%" alt="SnowPro Advanced MLOps Engineer, Snowflake, 2026 - 2028" /></a>
+<a href="https://achieve.snowflake.com/ecca2a9b-674d-465e-a10a-cbc15118f81d"><img src="assets/cert-2.svg" width="19%" alt="SnowPro Specialty Gen AI, Snowflake, 2025 - 2027" /></a>
+<a href="https://achieve.snowflake.com/a6a4c502-4c17-4898-8fac-f51d5e1a7a95"><img src="assets/cert-3.svg" width="19%" alt="SnowPro Advanced Data Scientist, Snowflake, 2025 - 2027" /></a>
+<a href="https://verify.skilljar.com/c/mnuseddwpugg"><img src="assets/cert-4.svg" width="19%" alt="Claude Certified Architect, Anthropic, 2026 - 2027" /></a>
+<a href="https://learn.microsoft.com/api/credentials/share/en-us/MahendraSingh-3059/7F5D45571F1BE513?sharingId"><img src="assets/cert-5.svg" width="19%" alt="SQL AI Developer Associate, Microsoft, 2026 - 2027" /></a>
+<a href="https://partnercertifications.sigmacomputing.com/credentials/b7bf1670-0f1a-4aef-9922-c823c2e52d9d?preview=1"><img src="assets/cert-6.svg" width="19%" alt="Sigma AI Apps Specialist, Sigma, 2026 - 2028" /></a>
+<a href="https://developerbadges.snowflake.com/bb9dcd41-50cc-44b9-92d4-d0dc178a632e"><img src="assets/cert-7.svg" width="19%" alt="Gen AI Bootcamp, Snowflake, 2025" /></a>
+<img src="assets/cert-8.svg" width="19%" alt="Advanced Designer, Dataiku, 2023 - 2033" />
+<a href="https://verify.skilljar.com/c/d6em2rw252t8"><img src="assets/cert-9.svg" width="19%" alt="Core Designer, Dataiku, 2024" /></a>
+<a href="https://verify.skilljar.com/c/4ka5egq7bpzs"><img src="assets/cert-10.svg" width="19%" alt="Generative AI Practitioner, Dataiku, 2025 - 2026, expired" /></a>
+<a href="https://credentials.databricks.com/779f78ac-8d96-4783-9781-fb748bcee50a"><img src="assets/cert-11.svg" width="19%" alt="Generative AI Fundamentals, Databricks, 2023 - 2025, expired" /></a>
+<a href="https://verify.skilljar.com/c/tox4o4trj8td"><img src="assets/cert-12.svg" width="19%" alt="ML Practitioner, Dataiku, 2024 - 2025, expired" /></a>
+<img src="assets/cert-13.svg" width="19%" alt="MLOps Practitioner, Dataiku, 2023 - 2025, expired" />
+<img src="assets/cert-14.svg" width="19%" alt="Dataiku Developer, Dataiku, 2023 - 2025, expired" />
+<img src="assets/cert-15.svg" width="19%" alt="ChatGPT for Data Analytics, Maven Analytics, 2023 - 2025, expired" />
 
-<sub>Click a card to verify it</sub>
+</div>
+
+#### ❄️ Snowflake & Data Platforms
+
+<div align="center">
+
+<a href="https://achieve.snowflake.com/35596dae-0265-47d5-92e1-a7eaa98234c5#acc.I6yRceaN"><img src="assets/cert-16.svg" width="19%" alt="SnowPro Advanced Data Engineer, Snowflake, 2026 - 2028" /></a>
+<a href="https://achieve.snowflake.com/573f7aca-36d0-4935-9d00-9af6716c72bc"><img src="assets/cert-17.svg" width="19%" alt="SnowPro Advanced Data Analyst, Snowflake, 2025 - 2027" /></a>
+<a href="https://achieve.snowflake.com/87a96b16-cc3f-4fbf-a65a-4cd4a6cc32f2#acc.0oesdNDf"><img src="assets/cert-18.svg" width="19%" alt="SnowPro Specialty Native Apps, Snowflake, 2025 - 2028" /></a>
+<a href="https://achieve.snowflake.com/e778a949-0e6d-444e-8d80-74026c1bebee"><img src="assets/cert-19.svg" width="19%" alt="SnowPro Associate Platform, Snowflake, 2025 - 2027" /></a>
+<a href="https://developerbadges.snowflake.com/26eee08a-0b6d-40aa-a338-cf91c5a3f51c"><img src="assets/cert-20.svg" width="19%" alt="Data Engineering Bootcamp, Snowflake, 2025 - 2027" /></a>
+<a href="https://achieve.snowflake.com/13b75845-9db1-4a73-8221-b352fe3002de"><img src="assets/cert-21.svg" width="19%" alt="SnowPro Advanced Architect, Snowflake, 2024 - 2026, expired" /></a>
+<a href="https://www.credly.com/badges/d832e4e1-a630-4c9a-b024-7408233090c4"><img src="assets/cert-22.svg" width="19%" alt="SnowPro Core, Snowflake, 2023 - 2025, expired" /></a>
+<a href="https://developerbadges.snowflake.com/08c30d38-970b-49ef-aee9-fa8e09c23fb4"><img src="assets/cert-23.svg" width="19%" alt="Snowflake Squad 2024, Snowflake, 2024 - 2025, expired" /></a>
+<a href="https://achieve.snowflake.com/cd4f26c7-b5b2-4379-8b81-ecc819686d2d"><img src="assets/cert-24.svg" width="19%" alt="Data Warehousing Workshop, Snowflake, 2024 - 2025, expired" /></a>
+<a href="https://www.credly.com/badges/8801a8db-7d28-4f91-9cb7-34864a1307b1"><img src="assets/cert-25.svg" width="19%" alt="Sales Professional, Snowflake, 2023 - 2025, expired" /></a>
+<a href="https://www.credly.com/badges/2d6acf85-d9fb-493a-955a-53c411a0d6b3"><img src="assets/cert-26.svg" width="19%" alt="Technical Sales Professional, Snowflake, 2023 - 2025, expired" /></a>
+<a href="https://learn.microsoft.com/api/credentials/share/en-us/MahendraSingh-3059/F2E0A60EE3792831?sharingId"><img src="assets/cert-27.svg" width="19%" alt="Fabric Analytics Engineer, Microsoft, 2024 - 2025, expired" /></a>
+<a href="https://credentials.databricks.com/478b2055-831f-424b-806e-c4d371e0ce6b"><img src="assets/cert-28.svg" width="19%" alt="Lakehouse Fundamentals, Databricks, 2023 - 2024, expired" /></a>
+<a href="https://credentials.getdbt.com/6a0218d9-8231-4a86-ae17-5ac2dcbbb23e"><img src="assets/cert-29.svg" width="19%" alt="dbt Fundamentals, dbt Labs, 2024 - 2026, expired" /></a>
+<a href="https://academy.sqldbm.com/certificates/lfw9odyb9j"><img src="assets/cert-30.svg" width="19%" alt="SqlDBM Fundamental, SqlDBM, 2023 - 2025, expired" /></a>
+
+</div>
+
+#### 🛡️ Data & AI Governance
+
+<div align="center">
+
+<a href="https://education.securiti.ai/verification/1334B10F6-1334AEC3D-12D26D076/"><img src="assets/cert-31.svg" width="19%" alt="AI Security, Securiti AI, 2025 - 2027" /></a>
+<a href="https://www.credly.com/badges/5174b06b-0789-49b9-aedd-1f55bf26e9c5"><img src="assets/cert-32.svg" width="19%" alt="Core Accreditation, Alation, 2025 - 2027" /></a>
+<a href="https://www.credly.com/badges/a40c21b2-1682-44d8-8f64-c091cc432dca"><img src="assets/cert-33.svg" width="19%" alt="Data Governance Advocate, Alation, 2024 - 2027" /></a>
+<a href="https://www.credly.com/badges/1f2a44cb-720c-4952-bc30-e60e26851ee3"><img src="assets/cert-34.svg" width="19%" alt="ONE v15 MDM Consumer, Ataccama, 2025 - 2027" /></a>
+<a href="https://learn.microsoft.com/api/credentials/share/en-us/MahendraSingh-3059/C806CDA13513E615?sharingId"><img src="assets/cert-35.svg" width="19%" alt="Security and Compliance, Microsoft, 2026 - 2027" /></a>
+<img src="assets/cert-36.svg" width="19%" alt="Advanced Technical, Alation, Accreditation" />
+<img src="assets/cert-37.svg" width="19%" alt="Data Protection Certificate, DPDP Act, India" />
+<a href="https://www.credly.com/badges/49fec65f-e6a5-4d76-93ca-189ca07b7281"><img src="assets/cert-38.svg" width="19%" alt="AI Governance Ready, Collibra, 2024 - 2026, expired" /></a>
+<img src="assets/cert-39.svg" width="19%" alt="Data Steward, Collibra, 2024 - 2026, expired" />
+<img src="assets/cert-40.svg" width="19%" alt="Data Governance Foundation, Collibra, 2024 - 2026, expired" />
+
+</div>
+
+#### 📊 Business Intelligence & Analytics
+
+<div align="center">
+
+<a href="https://credsverse.com/credentials/4c4fc1b7-5fa3-4f71-943a-3957e148a796?preview=1"><img src="assets/cert-41.svg" width="19%" alt="Partner Delivery Fundamentals, Sigma, 2026 - 2028" /></a>
+<a href="https://www.credly.com/badges/6b387515-7e48-40d1-9935-689a22e94dab"><img src="assets/cert-42.svg" width="19%" alt="Delivery Partner Certified, Sigma, 2025 - 2027" /></a>
+<a href="https://www.credly.com/badges/26cde5bc-e6ce-425c-b132-7b05bbdcdea5"><img src="assets/cert-43.svg" width="19%" alt="Domo Professional, Domo, 2025 - 2027" /></a>
+<img src="assets/cert-44.svg" width="19%" alt="Domo Student, Domo, 2025 - 2027" />
+<img src="assets/cert-45.svg" width="19%" alt="Tableau Server Architect, Tableau, 2020" />
+<img src="assets/cert-46.svg" width="19%" alt="Tableau Server Administrator, Tableau, Credential" />
+<img src="assets/cert-47.svg" width="19%" alt="Tableau Developer, Tableau, Credential" />
+<img src="assets/cert-48.svg" width="19%" alt="Tableau Designer, Tableau, Credential" />
+<img src="assets/cert-49.svg" width="19%" alt="ThoughtSpot Business User, ThoughtSpot, 2023" />
+<img src="assets/cert-50.svg" width="19%" alt="Tableau Certified Data Analyst, Tableau, 2023 - 2025, expired" />
+<img src="assets/cert-51.svg" width="19%" alt="Power BI Data Analyst, Microsoft, 2023 - 2025, expired" />
+<img src="assets/cert-52.svg" width="19%" alt="Designer Advanced, Alteryx, 2023 - 2025, expired" />
+<img src="assets/cert-53.svg" width="19%" alt="Designer Core, Alteryx, 2023 - 2025, expired" />
+<img src="assets/cert-54.svg" width="19%" alt="Alteryx Foundational, Alteryx, 2023 - 2025, expired" />
+<img src="assets/cert-55.svg" width="19%" alt="KNIME Basic Proficiency, KNIME, 2023 - 2025, expired" />
 
 </div>
 
 <details>
-<summary><b>☁️ Data, cloud and governance certifications (11)</b></summary>
-
-| Certification | Issuer | Valid until | Verify |
-|---|---|---|---|
-| **SnowPro Advanced: Data Engineer** | Snowflake | Oct 2028 | [View](https://achieve.snowflake.com/35596dae-0265-47d5-92e1-a7eaa98234c5#acc.I6yRceaN) |
-| **SnowPro Advanced: Data Analyst** | Snowflake | Sep 2027 | [View](https://achieve.snowflake.com/573f7aca-36d0-4935-9d00-9af6716c72bc) |
-| **SnowPro Specialty: Native Apps** | Snowflake | May 2028 | [View](https://achieve.snowflake.com/87a96b16-cc3f-4fbf-a65a-4cd4a6cc32f2#acc.0oesdNDf) |
-| **SnowPro Associate: Platform** | Snowflake | Nov 2027 | [View](https://achieve.snowflake.com/e778a949-0e6d-444e-8d80-74026c1bebee) |
-| **Security, Compliance, and Identity Fundamentals** | Microsoft | Jun 2027 | [View](https://learn.microsoft.com/api/credentials/share/en-us/MahendraSingh-3059/C806CDA13513E615?sharingId) |
-| **Sigma Partner Delivery Fundamentals** | Sigma | May 2028 | [View](https://credsverse.com/credentials/4c4fc1b7-5fa3-4f71-943a-3957e148a796?preview=1) |
-| **Sigma Delivery Partner Certified** | Sigma | Feb 2027 | [View](https://www.credly.com/badges/6b387515-7e48-40d1-9935-689a22e94dab) |
-| **Domo Professional** | Domo | Sep 2027 | [View](https://www.credly.com/badges/26cde5bc-e6ce-425c-b132-7b05bbdcdea5) |
-| **Alation Core Accreditation** | Alation | Jun 2027 | [View](https://www.credly.com/badges/5174b06b-0789-49b9-aedd-1f55bf26e9c5) |
-| **Alation Data Governance Advocate** | Alation | Sep 2027 | [View](https://www.credly.com/badges/a40c21b2-1682-44d8-8f64-c091cc432dca) |
-| **Ataccama ONE v15: MDM Consumer** | Ataccama | Jun 2027 | [View](https://www.credly.com/badges/1f2a44cb-720c-4952-bc30-e60e26851ee3) |
-
-</details>
-
-<details>
-<summary><b>📜 More certifications and courses, including earlier ones that have expired (64)</b></summary>
-
-**Snowflake**
-
-- [SnowPro Advanced: Architect (2024-2026)](https://achieve.snowflake.com/13b75845-9db1-4a73-8221-b352fe3002de)
-- [SnowPro Core (2023-2025)](https://www.credly.com/badges/d832e4e1-a630-4c9a-b024-7408233090c4)
-- [Build 2025 - 2026: Data Engineering Bootcamp](https://developerbadges.snowflake.com/26eee08a-0b6d-40aa-a338-cf91c5a3f51c)
-- [Snowflake Squad 2024](https://developerbadges.snowflake.com/08c30d38-970b-49ef-aee9-fa8e09c23fb4)
-- [Hands-On Essentials: Data Warehousing Workshop](https://achieve.snowflake.com/cd4f26c7-b5b2-4379-8b81-ecc819686d2d)
-- [Sales Professional Accreditation](https://www.credly.com/badges/8801a8db-7d28-4f91-9cb7-34864a1307b1)
-- [Technical Sales Professional Accreditation](https://www.credly.com/badges/2d6acf85-d9fb-493a-955a-53c411a0d6b3)
-
-**Databricks**
-
-- [Generative AI Fundamentals (2023-2025)](https://credentials.databricks.com/779f78ac-8d96-4783-9781-fb748bcee50a)
-- [Lakehouse Fundamentals (2023-2024)](https://credentials.databricks.com/478b2055-831f-424b-806e-c4d371e0ce6b)
-
-**Dataiku**
-
-- [Generative AI Practitioner (2025-2026)](https://verify.skilljar.com/c/4ka5egq7bpzs)
-- [ML Practitioner (2024-2025)](https://verify.skilljar.com/c/tox4o4trj8td)
-- [Core Designer (2024)](https://verify.skilljar.com/c/d6em2rw252t8)
-- Advanced Designer (2023-2033)
-- MLOps Practitioner (2023-2025)
-- Developer (2023-2025)
-
-**Microsoft**
-
-- [Fabric Analytics Engineer Associate (2024-2025)](https://learn.microsoft.com/api/credentials/share/en-us/MahendraSingh-3059/F2E0A60EE3792831?sharingId)
-- Power BI Data Analyst Associate (2023-2025)
-
-**Collibra**
-
-- [AI Governance-Ready (2024-2026)](https://www.credly.com/badges/49fec65f-e6a5-4d76-93ca-189ca07b7281)
-- Foundation of Data Governance (2024-2026)
-- Data Steward (2024-2026)
-
-**dbt Labs and SqlDBM**
-
-- [dbt Fundamentals (2024-2026)](https://credentials.getdbt.com/6a0218d9-8231-4a86-ae17-5ac2dcbbb23e)
-- [SqlDBM Fundamental (2023-2025)](https://academy.sqldbm.com/certificates/lfw9odyb9j)
+<summary><b>📜 More certificates and courses (33)</b></summary>
 
 **Tableau**
 
-- Certified Data Analyst (2023-2025)
-- Server Architect (2020)
-- Server Administrator
 - Site Administrator
-- Designer
-- Developer
 - Analyst
 - Author
 - Consumer
 - Executive Sponsor
 
-**Alteryx**
+**Earlier versions**
 
-- Designer Advanced (2021-2023, 2023-2025)
-- Designer Core (2021-2023, 2023-2025)
-- Foundational Micro-Credential (2023-2025)
-
-**Other platforms**
-
-- ThoughtSpot Business User (2023)
-- KNIME Basic Proficiency (2023-2025)
-- Domo Student (2025-2027)
+- Alteryx Designer Advanced (2021-2023)
+- Alteryx Designer Core (2021-2023)
 - Sigma Delivery Partner Certified (2023-2024, 2024-2025)
-- ChatGPT for Data Analytics, Maven Analytics (2023-2025)
+- Dataiku ML Practitioner (2023-2025)
 
 **Course certificates**
 
@@ -248,17 +235,56 @@ Mahendra_Singh:
 
 ---
 
+### 🌍 Domain Expertise
+
+<sub>Industries I know, and where AI adds value in each</sub>
+
+<div align="center">
+
+<img src="assets/domain-1.svg" width="24%" alt="Healthcare: Patient insights with AI" />
+<img src="assets/domain-2.svg" width="24%" alt="Pharma: Research search with AI" />
+<img src="assets/domain-3.svg" width="24%" alt="Clinical Trials: Trial monitoring with AI" />
+<img src="assets/domain-4.svg" width="24%" alt="Food &amp; Beverage: Demand forecasts with AI" />
+<img src="assets/domain-5.svg" width="24%" alt="FMCG: Shelf and stock with AI" />
+<img src="assets/domain-6.svg" width="24%" alt="Manufacturing: Predictive upkeep with AI" />
+<img src="assets/domain-7.svg" width="24%" alt="Banking: Fraud detection with AI" />
+<img src="assets/domain-8.svg" width="24%" alt="Insurance: Claims triage with AI" />
+<img src="assets/domain-9.svg" width="24%" alt="Marketing: Campaign insights with AI" />
+<img src="assets/domain-10.svg" width="24%" alt="Sales &amp; CRM: Lead scoring with AI" />
+<img src="assets/domain-11.svg" width="24%" alt="Finance &amp; Fintech: Risk alerts with AI" />
+<img src="assets/domain-12.svg" width="24%" alt="Retail &amp; E-commerce: Recommendations with AI" />
+<img src="assets/domain-13.svg" width="24%" alt="Supply Chain: Route and stock with AI" />
+<img src="assets/domain-14.svg" width="24%" alt="HR &amp; People: Attrition signals with AI" />
+<img src="assets/domain-15.svg" width="24%" alt="Hospitality &amp; Travel: Price forecasts with AI" />
+<img src="assets/domain-16.svg" width="24%" alt="Media: Audience insights with AI" />
+
+</div>
+
+---
+
 ### 💼 Experience
 
-| Role | Company | Period | Highlights |
-|---|---|---|---|
-| **Architect** | kipi.ai | Sep 2021 - Present | Manages a BI team of 10; delivered an internal application for 100+ users |
-| **Data Analytics & Governance Trainer** (part-time) | ExcelR Solutions | Dec 2019 - Sep 2025 | Weekend training for professionals and companies |
-| **Data Analytics Team Lead** | Fiserv | Nov 2020 - Sep 2021 | Tableau Server architecture, upgrades and migration to GCP for 2,000+ users |
-| **Senior BI Trainer** (part-time) | Imarticus Learning | Jan 2020 - Jan 2021 | Business intelligence training |
-| **Senior Consultant** | Uneecops Technologies | Apr 2018 - Nov 2020 | Client analytics from prototype to rollout and training |
-| **BI Consultant** | EY | Jun 2017 - Apr 2018 | Business intelligence consulting |
-| **BI Developer** | Rockwell Automation | Nov 2015 - Oct 2017 | Business intelligence development |
+<img src="assets/experience.svg" width="100%" alt="Experience timeline. Architect, kipi.ai, Sep 2021 - Present: Leads a BI team of 10, app for 100+ users. Data Analytics Team Lead, Fiserv, Nov 2020 - Sep 2021: Tableau on GCP, 2,000+ users. Senior Consultant, Uneecops, Apr 2018 - Nov 2020: Prototype to rollout. BI Consultant, EY, Jun 2017 - Apr 2018: BI consulting. BI Developer, Rockwell Automation, Nov 2015 - Oct 2017: BI development. Data &amp; Governance Trainer, ExcelR, part-time, Dec 2019 - Sep 2025: Weekend training. Senior BI Trainer, Imarticus, part-time, Jan 2020 - Jan 2021: BI training" />
+
+---
+
+### ✍️ I Write About AI
+
+<div align="center">
+
+<a href="https://medium.com/@mahendraa1188/the-ai-forward-deployed-engineer-the-complete-career-guide-for-2027-9afbc78ff5b6"><img src="assets/blog-1.svg" width="32%" alt="The AI Forward-Deployed Engineer: The Complete Career Guide for 2027, Dec 2026" /></a>
+<a href="https://medium.com/@mahendraa1188/the-ai-engineer-roadmap-2027-from-llms-and-rag-to-agentic-ai-63879614b12b"><img src="assets/blog-2.svg" width="32%" alt="The AI Engineer Roadmap 2027: From LLMs and RAG to Agentic AI, Nov 2026" /></a>
+<a href="https://medium.com/@mahendraa1188/the-case-for-small-how-small-language-models-actually-get-built-and-shipped-59854c717ed5"><img src="assets/blog-3.svg" width="32%" alt="The Case for Small: How Small Language Models Are Actually Built and Shipped, Aug 2026" /></a>
+<a href="https://medium.com/@mahendraa1188/why-local-ai-will-win-the-gpu-cost-problem-nobody-talks-about-8e27a19088f8"><img src="assets/blog-4.svg" width="32%" alt="Why Local AI Will Win: the GPU cost problem nobody talks about, Aug 2026" /></a>
+<a href="https://medium.com/@mahendraa1188/how-i-passed-the-snowpro-specialty-native-apps-certification-exam-above-88-0f39022b2f75"><img src="assets/blog-5.svg" width="32%" alt="How I Passed the SnowPro Specialty: Native Apps Certification Exam, May 2026" /></a>
+<a href="https://medium.com/@mahendraa1188/microsoft-ai-300-the-complete-guide-to-the-mlops-engineer-associate-certification-a40f4ed70d7e"><img src="assets/blog-6.svg" width="32%" alt="Microsoft AI-300: The Complete Guide to the MLOps Engineer Associate Certification, May 2026" /></a>
+
+<br/>
+
+<a href="https://medium.com/@mahendraa1188"><img src="https://img.shields.io/badge/Medium-Read_all_my_blogs-12100E?style=for-the-badge&logo=medium&logoColor=white" alt="Medium Read all my blogs" /></a>
+<a href="https://www.linkedin.com/in/mahendra-singh-%F0%9F%87%AE%F0%9F%87%B3%E2%9D%84%EF%B8%8F-%F0%9F%90%8D-83699485/"><img src="https://img.shields.io/badge/BeyondLayer-Weekly_newsletter-7F1D1D?style=for-the-badge" alt="BeyondLayer Weekly newsletter" /></a>
+
+</div>
 
 ---
 
